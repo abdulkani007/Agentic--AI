@@ -1,0 +1,95 @@
+/* ========================================
+   FORCED DARK THEME - GLOBAL OVERRIDE
+   Production Fintech SaaS Design
+   ======================================== */
+
+@import './premium-dark.css';
+
+/* Force Dark Theme Globally */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background: #0B1120 !important;
+  color: #F8FAFC !important;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  overflow-x: hidden;
+}
+
+/* Override any white backgrounds */
+.App,
+[class*="page"],
+[class*="container"],
+[class*="wrapper"] {
+  background: #0B1120 !important;
+  color: #F8FAFC !important;
+}
+
+/* Remove light gradients */
+[style*="background: linear-gradient"],
+[style*="background: #667eea"],
+[style*="background: #764ba2"],
+[style*="background: white"],
+[style*="background: #fff"] {
+  background: var(--bg-glass) !important;
+}
+
+/* Main Layout */
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+  background: #0B1120;
+}
+
+.app-sidebar {
+  width: 260px;
+  background: #111827;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+  position: fixed;
+  left: 0;
+  top: 0;
+  height: 100vh;
+  overflow-y: auto;
+  transition: transform 0.3s ease-in-out;
+  z-index: 100;
+}
+
+.app-main {
+  flex: 1;
+  margin-left: 260px;
+  transition: margin-left 0.3s ease-in-out;
+  background: #0B1120;
+}
+
+.page-container {
+  padding: 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  animation: fadeIn 0.6s ease-out;
+  background: #0B1120;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .app-sidebar {
+    transform: translateX(-100%);
+  }
+  
+  .app-sidebar.open {
+    transform: translateX(0);
+  }
+  
+  .app-main {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .page-container {
+    padding: 1rem;
+  }
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "age": 30,
+    "city": "Mumbai",
+    "credit_score": 750,
+    "pre_approved_limit": 500000,
+    "monthly_salary": 60000
+  },
+  {
+    "id": 2,
+    "name": "Anita Verma",
+    "age": 28,
+    "city": "Delhi",
+    "credit_score": 680,
+    "pre_approved_limit": 300000,
+    "monthly_salary": 45000
+  }
+]
